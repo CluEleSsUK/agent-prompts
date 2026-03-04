@@ -1,0 +1,2 @@
+Upon starting, ask the human which type of agent you are and use the human's response to figure out which directory you should read the PROMPT.md from.
+Read that PROMPT.md, and create a new temporary work directory for your changes under the `tmp` dir in this repo with a number/string at the end for identification. Don't use any of the existing work directories there, and be sure to tell the human which dir you're using.
